@@ -1,0 +1,24 @@
+2026-05-20 15:22:47,739 INFO Limited to first 10 rows
+2026-05-20 15:22:47,739 INFO Total rows to process: 10
+2026-05-20 15:22:47,740 INFO Row 2: USDA — Home | Natural Resources Conservation Service
+2026-05-20 15:22:59,141 INFO   before=success after=success → success
+2026-05-20 15:23:02,145 INFO Row 3: CEQ — Office of the Federal Chief Sustainability Officer
+2026-05-20 15:23:09,403 INFO   before=success after=success → success
+2026-05-20 15:23:12,407 INFO Row 4: CEQ — Office of the Federal Chief Sustainability Officer
+2026-05-20 15:23:15,562 INFO   before=success after=success → success
+2026-05-20 15:23:18,566 INFO Row 5: LCA — Federal LCA Commons Fact Sheet | Life Cycle Assessment Commo
+2026-05-20 15:23:22,066 INFO   before=success after=success → success
+2026-05-20 15:23:25,071 INFO Row 6: EPA — EJ Scorecard
+2026-05-20 15:23:31,944 INFO   before=success after=success → success
+2026-05-20 15:23:34,950 INFO Row 7: ANL — Other Models
+2026-05-20 15:23:41,597 INFO   before=success after=success → success
+2026-05-20 15:23:44,602 INFO Row 8: EPA — Power Sector Data | US EPA
+2026-05-20 15:23:51,449 INFO   before=success after=success → success
+2026-05-20 15:23:54,451 INFO Row 9: DOJ — Office of Environmental Justice | Office of Environmental Ju
+2026-05-20 15:24:03,809 INFO   before=success after=success → success
+2026-05-20 15:24:06,815 INFO Row 10: Whitehouse — National Climate Task Force | The White House
+2026-05-20 15:24:09,996 INFO   before=success after=success → success
+2026-05-20 15:24:13,002 INFO Row 11: Whitehouse — The White House
+2026-05-20 15:24:24,897 INFO   before=success after=success → success
+2026-05-20 15:24:27,903 INFO 
+Done. success=10 skipped=0 failed=0
