@@ -38,3 +38,5 @@ EDGI has manually tracked and annotated over 1,400 significant changes to federa
 ## Stack
 
 `wayback` · `beautifulsoup4` · `sqlite3` · `spacy` (en_core_web_trf) · `pandas` · `matplotlib`
+
+> **Note:** `data/epa_tracker.db` is not included in this repo (128MB).
