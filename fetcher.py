@@ -50,11 +50,12 @@ EDGI_API_PREFIX = "https://api.monitoring.envirodatagov.org"
 # ── HTML parsing ──────────────────────────────────────────────────────────────
 
 def extract_text_and_links(html: str) -> tuple[str, list[str]]:
-    """Strip HTML boilerplate, return (body_text, list_of_hrefs)."""
     soup = BeautifulSoup(html, "html.parser")
 
-    # Remove nav, header, footer, script, style — boilerplate
-    for tag in soup(["nav", "header", "footer", "script", "style", "noscript"]):
+    # Strip Wayback Machine injected toolbar and metadata
+    for tag in soup.find_all(id=["wm-ipp-base", "wm-ipp", "donato"]):
+        tag.decompose()
+    for tag in soup.find_all("div", class_=lambda c: c and "wb-" in c):
         tag.decompose()
 
     # Extract links before stripping tags
